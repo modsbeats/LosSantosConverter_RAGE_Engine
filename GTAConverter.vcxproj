@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <ProjectGuid>{6B2B3B3A-6F2E-4B7A-9C1E-1A2B3C4D5E6F}</ProjectGuid>
+    <RootNamespace>GTAConverter</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+
+  <PropertyGroup Label="UserMacros" />
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)obj\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)obj\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;GTAC_HAVE_LZX_ENCODER_BRIDGE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)vendor\miniz;$(ProjectDir)vendor\mspack;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Disabled</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;GTAC_HAVE_LZX_ENCODER_BRIDGE;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)vendor\miniz;$(ProjectDir)vendor\mspack;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+
+  <ItemGroup>
+    <ClCompile Include="src\Compression.cpp" />
+    <ClCompile Include="src\LzxEncoderBridge.cpp" />
+    <ClCompile Include="src\Rsc7.cpp" />
+    <ClCompile Include="src\converters\Bound.cpp" />
+    <ClCompile Include="src\converters\Dictionary.cpp" />
+    <ClCompile Include="src\converters\Drawable.cpp" />
+    <ClCompile Include="src\converters\Gen7Reader.cpp" />
+    <ClCompile Include="src\converters\Gen7Writer.cpp" />
+    <ClCompile Include="src\converters\ShaderRegs.cpp" />
+    <ClCompile Include="src\converters\Gen8Drawable.cpp" />
+    <ClCompile Include="src\converters\ShaderPresets.cpp" />
+    <ClCompile Include="src\converters\Gen8Reader.cpp" />
+    <ClCompile Include="src\converters\Gen8Resource.cpp" />
+    <ClCompile Include="src\converters\MeshDecimate.cpp" />
+    <ClCompile Include="src\converters\NavConv.cpp" />
+    <ClCompile Include="src\converters\TextureDict.cpp" />
+    <ClCompile Include="src\converters\RecConv.cpp" />
+    <ClCompile Include="src\converters\ScriptConv.cpp" />
+    <ClCompile Include="src\converters\MetaConv.cpp" />
+    <ClCompile Include="src\converters\EdConv.cpp" />
+    <ClCompile Include="src\converters\PsoConv.cpp" />
+    <ClCompile Include="src\texdec\bcn.cpp" />
+    <ClCompile Include="src\converters\BoundsConv.cpp" />
+    <ClCompile Include="src\converters\ClipConv.cpp" />
+    <ClCompile Include="src\converters\SMap.cpp" />
+    <ClCompile Include="src\converters\ClothConv.cpp" />
+    <ClCompile Include="src\converters\FragConv.cpp" />
+    <ClCompile Include="src\converters\Geometry.cpp" />
+    <ClCompile Include="src\converters\ShaderModel.cpp" />
+    <ClCompile Include="src\converters\Skeleton.cpp" />
+    <ClCompile Include="src\converters\VertexDecl.cpp" />
+    <ClCompile Include="src\converters\VertexXenos.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="vendor\miniz\miniz.c" />
+    <ClCompile Include="vendor\mspack\mspack\lzxd.c" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ClInclude Include="src\Compression.h" />
+    <ClInclude Include="src\Endian.h" />
+    <ClInclude Include="src\FormatTable.h" />
+    <ClInclude Include="src\LzxEncoderBridge.h" />
+    <ClInclude Include="src\PgBase.h" />
+    <ClInclude Include="src\Rsc7.h" />
+    <ClInclude Include="src\converters\Bound.h" />
+    <ClInclude Include="src\converters\Dictionary.h" />
+    <ClInclude Include="src\converters\Drawable.h" />
+    <ClInclude Include="src\converters\Gen7Reader.h" />
+    <ClInclude Include="src\converters\Gen7Writer.h" />
+    <ClInclude Include="src\converters\PagePlan.h" />
+    <ClInclude Include="src\converters\Gen7Builder.h" />
+    <ClInclude Include="src\converters\TextureDict.h" />
+    <ClInclude Include="src\converters\TexModel.h" />
+    <ClInclude Include="src\converters\BoundsConv.h" />
+    <ClInclude Include="src\converters\ShaderRegs.h" />
+    <ClInclude Include="src\converters\ClipConv.h" />
+    <ClInclude Include="src\converters\SMap.h" />
+    <ClInclude Include="src\converters\ClothConv.h" />
+    <ClInclude Include="src\converters\FragConv.h" />
+    <ClInclude Include="src\converters\SMapDst8.h" />
+    <ClInclude Include="src\converters\Gen8Drawable.h" />
+    <ClInclude Include="src\converters\ShaderPresets.h" />
+    <ClInclude Include="src\converters\ShaderPresets.inc" />
+    <ClInclude Include="src\converters\Gen8Reader.h" />
+    <ClInclude Include="src\converters\Gen8Resource.h" />
+    <ClInclude Include="src\converters\Geometry.h" />
+    <ClInclude Include="src\converters\ShaderModel.h" />
+    <ClInclude Include="src\converters\Skeleton.h" />
+    <ClInclude Include="src\converters\VertexDecl.h" />
+    <ClInclude Include="src\converters\VertexXenos.h" />
+    <ClInclude Include="vendor\miniz\miniz.h" />
+    <ClInclude Include="vendor\mspack\xmem_lzx.h" />
+    <ClInclude Include="vendor\mspack\mspack\mspack.h" />
+    <ClInclude Include="vendor\mspack\mspack\lzx.h" />
+    <ClInclude Include="vendor\mspack\mspack\readbits.h" />
+    <ClInclude Include="vendor\mspack\mspack\readhuff.h" />
+    <ClInclude Include="vendor\mspack\mspack\system.h" />
+  </ItemGroup>
+
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>
