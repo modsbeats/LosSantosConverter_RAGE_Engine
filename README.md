@@ -2,7 +2,7 @@
 
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?logo=windows&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shieldsields.io/badge/license-MIT-green)
 
 A Windows x64 C++17 utility for converting **Grand Theft Auto V RSC7 resources** between:
 
@@ -23,6 +23,7 @@ The project supports RAGE/GTA V resource formats through dedicated readers, writ
 - Bounds, navigation, cloth, fragment, skeleton, and geometry handling
 - Script, metadata, shader, PSO, and clip conversion modules
 - Visual Studio 2022 MSVC v143 x64 build configuration
+- Included `xcompress.dll` for supported Xbox 360/Xenon compression operations
 
 ## Requirements
 
@@ -32,6 +33,23 @@ The project supports RAGE/GTA V resource formats through dedicated readers, writ
 - MSVC v143 build tools
 - Windows 10 SDK
 - C++17 support
+
+## Included Runtime Files
+
+The repository and prebuilt Windows output include `xcompress.dll`:
+
+- `bin/x64/Release/xcompress.dll`
+- `helper_x86/redist/xcompress.dll`
+
+Keep `xcompress.dll` in the same directory as the executable. Both converter executables require their companion DLL for supported compression operations:
+
+```text
+GTAConverter.exe
+LosSantosRAGEEngineConverterGUI.exe
+xcompress.dll
+```
+
+Do not rename or move the DLL away from the executable.
 
 ## Building
 
@@ -58,18 +76,21 @@ The executable is normally produced in:
 bin\x64\Release\GTAConverter.exe
 ```
 
+The prebuilt release directory already contains `xcompress.dll` beside the executable.
+
 ## Usage
 
-Run the executable from Command Prompt or PowerShell:
+Keep the executable and `xcompress.dll` together, then run the executable from Command Prompt or PowerShell:
 
 ```powershell
-.\bin\x64\Release\GTAConverter.exe
+cd bin\x64\Release
+.\GTAConverter.exe
 ```
 
 Use `--help` to view supported command-line options:
 
 ```powershell
-.\bin\x64\Release\GTAConverter.exe --help
+.\GTAConverter.exe --help
 ```
 
 Supported usage and resource types can vary between builds and GTA V format versions.
@@ -82,6 +103,7 @@ src/converters/      Platform and resource format conversion modules
 src/texdec/          Texture decoding implementation
 gui/                 Graphical interface assets
 helper_x86/          32-bit helper components
+helper_x86/redist/   Redistributable runtime files, including xcompress.dll
 tools/               Development and auxiliary tools
 vendor/              Bundled third-party dependencies
 bin/                 Build output directory
@@ -103,6 +125,8 @@ Always keep backups of original files and test converted output in a safe develo
 ## Third-Party Code
 
 Some source code or dependencies remain subject to their own licenses. Review the relevant files and license notices in `vendor/` before redistributing the project.
+
+`xcompress.dll` is an additional third-party runtime component. Verify that you have the necessary redistribution rights before distributing it outside this repository.
 
 ## Responsible Use
 
