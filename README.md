@@ -2,7 +2,7 @@
 
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?logo=windows&logoColor=white)
-![License](https://img.shieldsields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 A Windows x64 C++17 utility for converting **Grand Theft Auto V RSC7 resources** between:
 
@@ -56,7 +56,7 @@ Do not rename or move the DLL away from the executable.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/modsthegoanimator/LosSantosConverter_RAGE_Engine.git
+git clone https://github.com/modsbeats/LosSantosConverter_RAGE_Engine.git
 cd LosSantosConverter_RAGE_Engine
 ```
 
@@ -95,6 +95,26 @@ Use `--help` to view supported command-line options:
 
 Supported usage and resource types can vary between builds and GTA V format versions.
 
+## Credits and Thanks
+
+Development and research for this project were assisted by ideas, formats, tools, and implementations from the following community projects:
+
+| Project | Maintainer / Developer | License | Purpose |
+|---|---|---|---|
+| [Xenia](https://github.com/xenia-project/xenia) | Xenia Project | BSD-2-Clause | Xbox 360 emulation and platform research |
+| [RPCS3](https://github.com/RPCS3/rpcs3) | RPCS3 Team | GPL-2.0 | PlayStation 3 emulation and platform research |
+| [CodeWalker](https://github.com/dfranx/CodeWalker) | dfranx | No license file found | GTA V file and resource exploration |
+| [szio](https://github.com/Simo9010/szio) | Simo9010 | No license file found | GTA V resource tooling |
+| [Sollumz](https://github.com/Sollumz/Sollumz) | Sollumz | MIT | GTA V modding and Blender resources |
+| [LibertyV](https://github.com/koolkdev/LibertyV) | koolkdev | No license file found | RAGE resource viewing and research |
+| [cdr2ydr](https://github.com/Transmet92/cdr2ydr) | Transmet92 | MIT | PS3-to-PC RAGE resource conversion |
+| [fivefury](https://github.com/Hancapo/fivefury) | Hancapo | The Unlicense | Python toolkit for GTA V resource files |
+| [RAGE Console Texture Editor](https://github.com/indirivacua/RAGE-Console-Texture-Editor) | indirivacua | No license file found | Console RAGE texture editing |
+
+Special thanks to all maintainers and contributors whose public work helped make RAGE and console resource research more accessible.
+
+> These projects are separate, are not maintained by this repository unless stated otherwise, and remain subject to their own licenses and terms.
+
 ## Repository Structure
 
 ```text
@@ -128,6 +148,8 @@ Some source code or dependencies remain subject to their own licenses. Review th
 
 `xcompress.dll` is an additional third-party runtime component. Verify that you have the necessary redistribution rights before distributing it outside this repository.
 
+No license in a linked project should be treated as permission to reuse or redistribute that project's code. Consult its maintainer or applicable law before using it.
+
 ## Responsible Use
 
 Use this software only with files you own or are authorized to modify. Do not distribute proprietary Rockstar assets or other copyrighted game content without the necessary rights.
@@ -140,7 +162,7 @@ The software is experimental and provided without support or warranty. The maint
 
 Los Santos RAGE Engine Converter is licensed under the [MIT License](LICENSE).
 
-Copyright © 2026 modsthegoanimator
+Copyright © 2026 modsbeats
 
 ## Copyright Notice
 
