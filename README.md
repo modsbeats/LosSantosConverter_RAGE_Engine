@@ -107,6 +107,7 @@ Development and research for this project were assisted by ideas, formats, tools
 | [szio](https://github.com/Simo9010/szio) | Simo9010 | No license file found | GTA V resource tooling |
 | [Sollumz](https://github.com/Sollumz/Sollumz) | Sollumz | MIT | GTA V modding and Blender resources |
 | [LibertyV](https://github.com/koolkdev/LibertyV) | koolkdev | No license file found | RAGE resource viewing and research |
+| IVPC2Xbox | Not identified | No license file found | Xbox conversion tool |
 | [cdr2ydr](https://github.com/Transmet92/cdr2ydr) | Transmet92 | MIT | PS3-to-PC RAGE resource conversion |
 | [fivefury](https://github.com/Hancapo/fivefury) | Hancapo | The Unlicense | Python toolkit for GTA V resource files |
 | [RAGE Console Texture Editor](https://github.com/indirivacua/RAGE-Console-Texture-Editor) | indirivacua | No license file found | Console RAGE texture editing |
