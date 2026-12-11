@@ -56,8 +56,8 @@ Do not rename or move the DLL away from the executable.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/modsbeats/LosSantosConverter_RAGE_Engine.git
-cd LosSantosConverter_RAGE_Engine
+git clone https://github.com/modsbeats/GTA-Converter.git
+cd GTA-Converter
 ```
 
 2. Open `GTAConverter.sln` in Visual Studio.
