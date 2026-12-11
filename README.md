@@ -45,7 +45,7 @@ Keep `xcompress.dll` in the same directory as the executable. Both converter exe
 
 ```text
 GTAConverter.exe
-LosSantosRAGEEngineConverterGUI.exe
+LosSantosRAGEEngineConverter(GTA Converter)GUI.exe
 xcompress.dll
 ```
 
